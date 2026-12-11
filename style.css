@@ -1,0 +1,145 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e9e5ff, #fce7f3);
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(70, 50, 120, 0.15);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #493276;
+  font-size: 28px;
+}
+
+header p {
+  color: #999;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.calculator label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #493276;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e4dcef;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #7952c7;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #7952c7;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+}
+
+.reset, .clear {
+  background: #f2edfa;
+  color: #7952c7;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 15px;
+  text-align: center;
+  background: #f5f1fc;
+  color: #493276;
+}
+
+.result h2 {
+  font-size: 35px;
+  margin: 10px 0;
+}
+
+.result p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.history {
+  margin-top: 25px;
+}
+
+.history h2 {
+  color: #493276;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+#history-list {
+  list-style: none;
+}
+
+#history-list li {
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #f8f6fc;
+  border-radius: 10px;
+  color: #66527f;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  color: #aaa;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+footer small {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+@media (max-width: 400px) {
+  .container {
+    padding: 20px;
+  }
+}
